@@ -16,12 +16,14 @@ cd RobotAlgorithm-GPS-Localization-team04/week2/src
 1. Arduino IDE에서 `GPS_LLA/GPS_LLA.ino`를 열고 보드를 Arduino Mega 2560으로 고른 뒤 업로드합니다. 시리얼 모니터(115200 baud)에 `[위도, 경도, 고도]`가 1초마다 나옵니다. 실내에서는 `[NaN, NaN, NaN]`이 나옵니다.
 2. 시리얼 모니터를 닫습니다. MATLAB과 포트를 같이 쓸 수 없습니다.
 3. `GPS_KalmanFilter_HW/main.m`의 `port`를 Arduino IDE의 도구 > 포트에 보이는 이름으로 바꿉니다. Windows는 `'COM14'`, macOS는 `'/dev/cu.usbmodem1101'` 같은 형태입니다.
-4. MATLAB에서 `GPS_KalmanFilter_HW` 폴더를 현재 폴더로 두고 `main`을 실행합니다. 터미널에서는 아래처럼 실행할 수 있습니다.
+4. MATLAB에서 `GPS_KalmanFilter_HW/main.m`을 열고 실행(F5)합니다. 현재 폴더가 다르다고 물으면 "폴더 변경"을 누릅니다. 명령 창에서 실행하려면 clone한 폴더에서 아래처럼 입력합니다.
 
-```bash
-cd GPS_KalmanFilter_HW
-matlab -r main
+```matlab
+cd RobotAlgorithm-GPS-Localization-team04/week2/src/GPS_KalmanFilter_HW
+main
 ```
+
+하늘이 트인 실외에서 실행해야 위치가 잡힙니다. 별 궤적을 기록하려면 실행 전에 `main.m`의 `logFile`을 `'star_log.csv'`로 바꿉니다.
 
 지도 창에 회색 선(원래 GPS), 파란 점(잡음을 더한 센서 값), 빨간 선과 원(칼만 필터 추정과 95% 범위)이 그려집니다. 창을 닫으면 끝납니다.
 

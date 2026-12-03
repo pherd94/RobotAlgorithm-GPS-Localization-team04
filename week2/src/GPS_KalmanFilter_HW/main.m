@@ -23,7 +23,7 @@
 clear all; close all; clc;
 fprintf('실행 파일: %s\n', which('main'));
 
-port     = 'COM14';                         % 아두이노 IDE에서 확인 가능
+port     = '/dev/cu.usbmodem13201';                       % 아두이노 IDE에서 확인 가능
 mapFile  = 'campus.geojson';
 viewSize = 200;
 logFile  = '';                              % csv 파일 명 지정
