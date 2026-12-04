@@ -26,7 +26,7 @@ fprintf('실행 파일: %s\n', which('main'));
 port     = '/dev/cu.usbmodem13201';                       % 아두이노 IDE에서 확인 가능
 mapFile  = 'campus.geojson';
 viewSize = 200;
-logFile  = '';                              % csv 파일 명 지정
+logFile  = 'star_log.csv';                              % csv 파일 명 지정
 
 sampleTime = 1;                             % 데이터 획득 주기(sec). 최솟값: 1
 
